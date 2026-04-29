@@ -1,0 +1,12 @@
+{
+  "crons": [
+    {
+      "path": "/api/cron/send-letters",
+      "schedule": "* * * * *"
+    },
+    {
+      "path": "/api/cron/send-followups",
+      "schedule": "*/5 * * * *"
+    }
+  ]
+}
